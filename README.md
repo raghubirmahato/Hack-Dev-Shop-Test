@@ -3,9 +3,6 @@
 A small, fictional computer-hardware web shop ("CoreByte") used as the **test target** for
 Hack Dev Defence (HDD), a web application firewall and reverse proxy.
 
-> **Lab only, deliberately vulnerable.** The admin login builds its SQL query by string concatenation on purpose, so a
-> web application firewall can be demonstrated blocking the injection. All data is fake. Do not reuse this code, and do
-> not put real data or real credentials in it.
 
 ## What it contains
 
